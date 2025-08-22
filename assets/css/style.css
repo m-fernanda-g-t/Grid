@@ -1,0 +1,120 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+header{
+grid-area: header;
+background-color: rgb(16, 39, 47);
+}
+menu{
+grid-area: menu;
+background-color: rgb(230, 230, 230);
+}
+main{
+grid-area: main;
+background-color: rgb(230, 230, 230);
+}
+footer{
+grid-area: footer;
+background-color: rgb(255, 255, 255);
+}
+.grid-container{
+    height: 100vh;
+    display: grid;
+    grid-template-areas: 
+    "header header"
+    "menu main"
+    
+    "footer footer";
+    
+    grid-template-rows: auto 5fr auto;
+    grid-template-columns: 2fr 10fr;
+}
+.productos-container{
+    display: grid;
+    background-color: rgb(230, 230, 230);
+    gap: 1rem;
+grid-template-columns: 32% 32% 32%;
+justify-content: start;
+align-items: center;
+
+padding-top: 1rem;
+padding-bottom: 1rem;
+padding-right: 1rem;
+
+
+}
+.productos-container menu {
+    overflow-y: auto;
+}
+.producto {
+    background-color: rgb(255, 255, 255);
+    height: 500px;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+   
+}
+footer{
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    height: 3rem;
+}
+header{
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    height: 3rem;
+    color: rgb(255, 255, 255);
+    font-size: 1rem;
+}
+.asidebar {
+    display: flex;
+    flex-direction: column;
+
+}
+.asidebar h2 {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 0.5rem;
+
+}
+.asidebar p {
+    padding-left: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+.asidebar span{
+    color: dimgray;
+}
+.btn {
+  background-color: rgb(16, 39, 47); /* color de fondo */
+  color: white;              /* color del texto */
+  border: none;              /* sin borde */
+  padding: 10px 20px;        /* espacio interno */
+  border-radius: 8px;        /* bordes redondeados */
+  cursor: pointer;           /* cambia el cursor */
+  font-size: 16px;
+  
+}
+
+.btn:hover {
+  background-color: rgb(16, 39, 47); /* cambia al pasar el mouse */
+}
+.producto img {
+  width: 100%;
+  height: 60%;                  /* llena la fila del grid */
+  object-fit: contain;
+}
+.descripcion {
+    display: flex;
+    flex-direction: column;
+
+     align-items: center;
+}
